@@ -1,6 +1,5 @@
 # Cybersecurity-Exercise-Network-Forensics-TLS-Decryption
 
----
 
 ## Overview
 
